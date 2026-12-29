@@ -18,5 +18,10 @@
     "@eslint/js": "^10.0.1",
     "@google/clasp": "^3.4.1",
     "eslint": "^10.17.0"
+  },
+  "overrides": {
+    "rimraf": {
+      "glob": "^14.0.6"
+    }
   }
 }
