@@ -213,7 +213,7 @@ newest_eventsは値が変化したときに更新されるため、しきい値�
 
 # 開発
 
-必要なNode.jsは22以上。
+必要なNode.jsは26以上。
 
 ```
 npm install
@@ -289,7 +289,7 @@ npm run lint
 
 ## CI
 
-masterへのpushとpull requestで、GitHub Actionsが `npm test` (Node.js 22 / 24 / 26)と
+masterへのpushとpull requestで、GitHub Actionsが `npm test` (Node.js 26)と
 `npm run lint` を実行する。定義は `.github/workflows/test.yml`。
 
 GitHub Actionsとnpm(clasp)のバージョン更新は、Dependabotが週次でまとめてPRを作る
